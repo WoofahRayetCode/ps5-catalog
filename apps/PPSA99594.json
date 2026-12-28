@@ -10,5 +10,5 @@
     "source_repo":  "https://github.com/fthdgn-gh/Alembic",
     "artifact_url":  "https://github.com/fthdgn-gh/Alembic/releases/download/v0.8.6/alembic-app-v0.8.6.zip",
     "sha256":  "0f65deb3097ca6afe6d85d6f57603d8e1c3f791fa200ebbe31e390edf6ef4c0b",
-    "icon_url":  "https://raw.githubusercontent.com/fthdgn-gh/Alembic/v0.8.6/sce_sys/icon0.png"
+    "icon_url":  "https://raw.githubusercontent.com/fthdgn-gh/Alembic/v0.8.6/app/sce_sys/icon0.png"
 }
