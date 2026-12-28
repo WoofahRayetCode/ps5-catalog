@@ -1,0 +1,14 @@
+﻿{
+    "titleid":  "PPSA99257",
+    "name":  "PS5 Browser (Native)",
+    "kind":  "app",
+    "category":  "utilities",
+    "description":  "Native web browser app for the PS5 home screen.",
+    "license":  "See repository",
+    "author":  "Vibe-Code-Jesus",
+    "version":  "native-v01.000.012",
+    "source_repo":  "https://github.com/Vibe-Code-Jesus/PS5Browser-Releases",
+    "artifact_url":  "https://github.com/Vibe-Code-Jesus/PS5Browser-Releases/releases/download/native-v01.000.012/PS5Browser-Native-01.000.012-Preview.zip",
+    "sha256":  "9b4f73803560e73ca7459623ef4f3fbfc12a748346485378ecc8ae38eb99a604",
+    "icon_url":  "https://raw.githubusercontent.com/Vibe-Code-Jesus/PS5Browser-Releases/native-v01.000.012/sce_sys/icon0.png"
+}
